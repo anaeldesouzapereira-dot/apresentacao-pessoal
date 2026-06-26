@@ -1,0 +1,16 @@
+body {
+    background-color: rgb(255, 0, 0);
+    font-family: monospace;
+}
+p {
+    color: blue;
+}
+img {
+    border: solid #0633c9de 5px;
+    width: 200px;
+    margin: 50px;
+    padding: 20px;
+}
+h1 {
+    text-align: center;
+}
